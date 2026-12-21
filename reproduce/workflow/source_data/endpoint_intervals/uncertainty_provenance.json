@@ -1,0 +1,18 @@
+{
+  "seed": 20261029,
+  "bootstrap_resamples": 100000,
+  "confidence": 0.95,
+  "input_sha256": {
+    "figure_sources/supplementary/data/conditions.csv": "ea9342956c8ead65f38b7064339aaa5bf463851e9838b8ca4fd265cf583dfb08",
+    "source_data/pair_residences/aem/AEM_transport_blocks.csv": "b0d80a1db9a9d7e94bec9723cc16cc3e4713effbaa5439269dc3eaa6e344ac1b",
+    "source_data/pair_residences/aem/AEM_pair_factorization_blocks.csv": "9becb7fddc4e0e5352b24326a69e1987571570f99645c2c8485a6ea3d5180b48",
+    "source_data/mechanism/block_tables/1koh/transport_factors.csv": "4dfabf9eeae72ac9860eede0d51823bddc8bd7edc8d9252448babd700379c196",
+    "source_data/mechanism/block_tables/25koh/transport_factors.csv": "cb923419d512b1ab1cf33cf7958d45d99acef5d7998cf0984e19129d04547d47",
+    "source_data/mechanism/block_tables/AEM_T350K_lambda50/transport_factors.csv": "ac1893f9c529a15619f071c7622efd5dead9058dab7b8e2d06531e745f2d1cea",
+    "source_data/mechanism/block_tables/AEM_T350K_lambda5/transport_factors.csv": "2426df74ec5e86e6fead24dce77f572d6efb70a0df4ea976a5a6e23803ee03b8"
+  },
+  "primary_KOH": "Approximate log-delta Welch-t interval from archived unrounded means, SEMs and block counts; original block vectors unavailable in supplied archive.",
+  "primary_AEM": "Percentile interval from joint resampling of available complete 1 ns primary blocks.",
+  "matched_check": "Separate percentile bootstrap of matched-window fits; primary estimates unchanged.",
+  "scope": "Within-trajectory block uncertainty, conditional on the sampling and block-independence approximation; not morphology, force-field, nuclear-quantum or asymptotic uncertainty."
+}

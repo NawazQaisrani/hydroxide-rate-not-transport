@@ -1,0 +1,5 @@
+system,c_M,lambda,n_blk,same_residence,delayed_K30,D_cross_fitted,D_cross_fitted_se
+KOH,0.56,,10,0.184,-0.187,-0.007,0.015
+KOH,17.89,,10,0.030,-0.049,-0.0207,0.0008
+AEM,,50,5,0.193,-0.180,0.013,0.020
+AEM,,5,22,0.030,-0.090,-0.0574,0.0018

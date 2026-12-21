@@ -1,0 +1,11 @@
+quantity,system,estimate,ci95_low,ci95_high
+D_tot_fold,KOH,14.31,11.12,18.42
+D_tot_fold,AEM,14.75,12.89,17.01
+D_str_fold,KOH,9.60,7.57,12.17
+D_str_fold,AEM,6.85,6.25,7.56
+Gamma_raw_pct,KOH,24.2,21.1,27.2
+Gamma_raw_pct,AEM,8.5,5.7,11.1
+f_eff_pct,KOH,86.1,82.8,88.8
+f_eff_pct,AEM,84.1,82.8,85.4
+Gamma_pair_fold,KOH,2.87,2.77,2.98
+Gamma_pair_fold,AEM,2.33,2.21,2.43

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="80.357mm" viewBox="1150 220 1120 600"><title>Figure 2. Pair defect identity and residence pathways</title><desc>Final Figure 2 schematic. Previous, current and alternative next pair residences are grey; pathway labels are black. Onward residence label shifted along the arrow to clear the dashed dimer boundary. Proton rattling inside the pair is bold. No background waters or panel letter. Hydroxide oxygen is orange, matched to the Figure 1 OH palette; the branch-back arrow is dark gold for separation. Water oxygens remain red and hydrogens white.</desc><rect x="1150" y="220" width="1120" height="890" fill="white" /><defs><radialGradient id="oxygen-red" cx="30%" cy="24%" r="78%"><stop offset="0" stop-color="#fff1ef" /><stop offset="0.24" stop-color="#ff2018" /><stop offset="0.75" stop-color="#ff2018" /><stop offset="1" stop-color="#b60000" /></radialGradient>
+<radialGradient id="hydroxide-orange" cx="30%" cy="24%" r="78%"><stop offset="0" stop-color="#fff0c8" /><stop offset="0.24" stop-color="#f5a502" /><stop offset="0.75" stop-color="#f5a502" /><stop offset="1" stop-color="#aa6600" /></radialGradient>
+<radialGradient id="hydrogen" cx="30%" cy="24%" r="78%"><stop offset="0" stop-color="#ffffff" /><stop offset="0.24" stop-color="#eeeeee" /><stop offset="0.75" stop-color="#eeeeee" /><stop offset="1" stop-color="#939393" /></radialGradient>
+<marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="28" refX="33" refY="14.0" orient="auto"><path d="M0 0 L34 14.0 L0 28 Z" fill="#0639cd" /></marker>
+<marker id="arrow-orange" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="28" refX="33" refY="14.0" orient="auto"><path d="M0 0 L34 14.0 L0 28 Z" fill="#e69f00" /></marker>
+<marker id="arrow-magenta" markerUnits="userSpaceOnUse" markerWidth="34" markerHeight="28" refX="33" refY="14.0" orient="auto"><path d="M0 0 L34 14.0 L0 28 Z" fill="#c600cb" /></marker>
+<marker id="arrow-pair-blue" markerUnits="userSpaceOnUse" markerWidth="28" markerHeight="23" refX="27" refY="11.5" orient="auto"><path d="M0 0 L28 11.5 L0 23 Z" fill="#0639cd" /></marker>
+<marker id="arrow-pair-orange" markerUnits="userSpaceOnUse" markerWidth="28" markerHeight="23" refX="27" refY="11.5" orient="auto"><path d="M0 0 L28 11.5 L0 23 Z" fill="#9C6500" /></marker>
+<clipPath id="foreground-only"><rect x="1115" y="260" width="1200" height="530" /></clipPath></defs><g clip-path="url(#foreground-only)"><text x="566" y="65" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="normal" text-anchor="middle" fill="#000000">Single-transfer representation</text>
+<text x="1160" y="65" font-family="DejaVu Sans" font-size="36.061728" data-font-pt="8" font-weight="bold" text-anchor="start" fill="#000000">b</text>
+<text x="1710" y="65" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="normal" text-anchor="middle" fill="#000000">Pair transfer representation</text>
+<line x1="380" y1="305" x2="309.28932188134524" y2="375.71067811865476" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="380" y1="305" x2="309.28932188134524" y2="375.71067811865476" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="380.0000" cy="305.0000" r="48.6" fill="url(#hydroxide-orange)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="366.8780" cy="288.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="309.2893" cy="375.7107" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="302.2693" cy="366.8707" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="380" y="316" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">A</text>
+<line x1="809" y1="305" x2="709.0" y2="305.0" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="809" y1="305" x2="709.0" y2="305.0" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<line x1="809" y1="305" x2="834.0380004054441" y2="401.8147640378108" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="809" y1="305" x2="834.0380004054441" y2="401.8147640378108" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="809.0000" cy="305.0000" r="48.6" fill="url(#oxygen-red)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="795.8780" cy="288.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="709.0000" cy="305.0000" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="701.9800" cy="296.1600" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<circle cx="834.0380" cy="401.8148" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="827.0180" cy="392.9748" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="809" y="316" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">B</text>
+<path d="M474 292 H627" fill="none" stroke="#0639cd" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-blue)" />
+<text x="550" y="256" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">Defect transfer</text>
+<path d="M627 355 H474" fill="none" stroke="#e69f00" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-orange)" />
+<text x="550" y="403" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">Proton transfer</text>
+<text x="566" y="600" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">Carrier location at <tspan font-style="italic">t</tspan> + <tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="22.989352" data-font-pt="5.1">obs</tspan></text>
+<circle cx="280" cy="700" r="54" fill="#edf7d8" stroke="#000000" stroke-width="3" data-endpoint="A" />
+<text x="280" y="711" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">A</text>
+<text x="280" y="806" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">Return to A</text>
+<circle cx="566" cy="700" r="54" fill="#edf7d8" stroke="#000000" stroke-width="3" data-endpoint="B" />
+<text x="566" y="711" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">B</text>
+<text x="566" y="806" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">At B</text>
+<circle cx="852" cy="700" r="54" fill="#edf7d8" stroke="#000000" stroke-width="3" data-endpoint="C" />
+<text x="852" y="711" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">C</text>
+<text x="852" y="806" font-family="DejaVu Sans" font-size="27.046296" data-font-pt="6" font-weight="normal" text-anchor="middle" fill="#000000">Outside {A,B}</text>
+<rect x="1595" y="541" width="435" height="221" rx="100" fill="none" stroke="#68737D" stroke-width="3.5" stroke-dasharray="18 13" />
+<path d="M1690 574 Q1655 435 1550 365" fill="none" stroke="#9C6500" stroke-width="8" stroke-linecap="round" marker-end="url(#arrow-pair-orange)" />
+<path d="M1954 559 C1990 488 2009 430 2017 387" fill="none" stroke="#0639cd" stroke-width="8" stroke-linecap="round" marker-end="url(#arrow-pair-blue)" />
+<path d="M1625 630 L1420 630" fill="none" stroke="#c600cb" stroke-width="9" stroke-linecap="round" marker-end="url(#arrow-magenta)" />
+<g id="branch-site-C" transform="translate(-30 0)"><line x1="1521" y1="366" x2="1573.158023564911" y2="451.3202237327247" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1521" y1="366" x2="1573.158023564911" y2="451.3202237327247" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<line x1="1521" y1="366" x2="1590.5432471317156" y2="294.1408545947203" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1521" y1="366" x2="1590.5432471317156" y2="294.1408545947203" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="1521.0000" cy="366.0000" r="48.6" fill="url(#oxygen-red)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="1507.8780" cy="349.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="1573.1580" cy="451.3202" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1566.1380" cy="442.4802" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<circle cx="1590.5432" cy="294.1409" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1583.5232" cy="285.3009" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="1521" y="377" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">C</text>
+</g><line x1="2037" y1="317" x2="1937.0" y2="317.0" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="2037" y1="317" x2="1937.0" y2="317.0" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<line x1="2037" y1="317" x2="2062.038000405444" y2="413.8147640378108" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="2037" y1="317" x2="2062.038000405444" y2="413.8147640378108" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="2037.0000" cy="317.0000" r="48.6" fill="url(#oxygen-red)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="2023.8780" cy="300.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="1937.0000" cy="317.0000" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1929.9800" cy="308.1600" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<circle cx="2062.0380" cy="413.8148" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="2055.0180" cy="404.9748" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="2037" y="328" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">C</text>
+<g id="previous-site-X" transform="translate(-30 0)"><line x1="1312" y1="630" x2="1410.4807753012208" y2="647.364817766693" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1312" y1="630" x2="1410.4807753012208" y2="647.364817766693" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<line x1="1312" y1="630" x2="1270.530675734376" y2="720.9961270876543" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1312" y1="630" x2="1270.530675734376" y2="720.9961270876543" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="1312.0000" cy="630.0000" r="48.6" fill="url(#oxygen-red)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="1298.8780" cy="613.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="1410.4808" cy="647.3648" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1403.4608" cy="638.5248" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<circle cx="1270.5307" cy="720.9961" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1263.5107" cy="712.1561" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="1312" y="641" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">X</text>
+</g><line x1="1683" y1="631" x2="1683.0" y2="731.0" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1683" y1="631" x2="1683.0" y2="731.0" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="1683.0000" cy="631.0000" r="48.6" fill="url(#hydroxide-orange)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="1669.8780" cy="614.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="1683.0000" cy="731.0000" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1675.9800" cy="722.1600" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="1683" y="642" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">A</text>
+<line x1="1938" y1="628" x2="1838.0" y2="628.0" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1938" y1="628" x2="1838.0" y2="628.0" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<line x1="1938" y1="628" x2="1963.038000405444" y2="724.8147640378107" stroke="#555" stroke-width="24" stroke-linecap="round" />
+<line x1="1938" y1="628" x2="1963.038000405444" y2="724.8147640378107" stroke="#ffffff" stroke-width="19" stroke-linecap="round" />
+<circle cx="1938.0000" cy="628.0000" r="48.6" fill="url(#oxygen-red)" stroke="#151515" stroke-width="2.2" data-atom="O" />
+<ellipse cx="1924.8780" cy="611.4760" rx="5.1030" ry="7.0470" fill="white" opacity="0.72" />
+<circle cx="1838.0000" cy="628.0000" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1830.9800" cy="619.1600" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<circle cx="1963.0380" cy="724.8148" r="26" fill="url(#hydrogen)" stroke="#151515" stroke-width="2.2" data-atom="H" />
+<ellipse cx="1956.0180" cy="715.9748" rx="2.7300" ry="3.7700" fill="white" opacity="0.72" />
+<text x="1938" y="639" font-family="DejaVu Sans" font-size="31.554012" data-font-pt="7" font-weight="bold" text-anchor="middle" fill="#000000">B</text>
+<line x1="1734" y1="630" x2="1810" y2="628" stroke="#68737D" stroke-width="3" stroke-dasharray="7 6" />
+</g><text x="1812" y="580" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#6B7077"><tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="14">m</tspan><tspan baseline-shift="baseline"> = {A, B}</tspan></text><text x="1818" y="705" font-family="DejaVu Sans" font-size="23" text-anchor="middle" fill="#111" font-weight="bold">proton rattling</text><text x="1282" y="550" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#6B7077"><tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="14">m−1</tspan><tspan baseline-shift="baseline"> = {X, A}</tspan></text><g transform="translate(1520 630) rotate(0)" id="labels-exact-return"><text x="0" y="-25" font-family="DejaVu Sans" font-size="22" text-anchor="middle" fill="#000">exact return</text><text x="0" y="42" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#6B7077"><tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="14">m+1</tspan><tspan baseline-shift="baseline"> = {X, A}</tspan></text></g><g transform="translate(1989 465) rotate(-70)" id="labels-onward"><text x="0" y="-22" font-family="DejaVu Sans" font-size="22" text-anchor="middle" fill="#000">onward</text><text x="-20" y="66" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#6B7077"><tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="14">m+1</tspan><tspan baseline-shift="baseline"> = {B, C}</tspan></text></g><g transform="translate(1638 452) rotate(56.2)" id="labels-branch-back"><text x="0" y="-23" font-family="DejaVu Sans" font-size="22" text-anchor="middle" fill="#000">branch-back</text><text x="12" y="28" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#6B7077"><tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="14">m+1</tspan><tspan baseline-shift="baseline"> = {A, C}</tspan></text></g></svg>

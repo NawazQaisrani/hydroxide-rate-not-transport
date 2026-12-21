@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article below."
+title: "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity — source data, analysis and plotting code"
+type: software
+authors:
+  - family-names: Qaisrani
+    given-names: Muhammad Nawaz
+    affiliation: "Institute of Physics, Technische Universität Ilmenau"
+    email: muhammad-nawaz.qaisrani@tu-ilmenau.de
+  - family-names: Hänseroth
+    given-names: Jonas
+    affiliation: "Institute of Physics, Technische Universität Ilmenau"
+  - family-names: Tuckerman
+    given-names: Mark E.
+    affiliation: "Department of Chemistry, New York University"
+  - family-names: Dreßler
+    given-names: Christian
+    affiliation: "Institute of Physics, Technische Universität Ilmenau"
+license: MIT
+keywords:
+  - hydroxide transport
+  - proton transfer
+  - effective correlation factor
+  - concentrated electrolytes
+  - anion-exchange membrane
+  - machine-learned interatomic potentials
+  - molecular dynamics
+preferred-citation:
+  type: article
+  title: "Rate Is Not Transport: Proton-Transfer Correlations Limit Hydroxide Diffusion under Water Scarcity"
+  authors:
+    - family-names: Qaisrani
+      given-names: Muhammad Nawaz
+    - family-names: Hänseroth
+      given-names: Jonas
+    - family-names: Tuckerman
+      given-names: Mark E.
+    - family-names: Dreßler
+      given-names: Christian
+  year: 2026
+  status: submitted

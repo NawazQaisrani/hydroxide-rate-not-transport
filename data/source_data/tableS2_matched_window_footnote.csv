@@ -1,0 +1,5 @@
+quantity,system,estimate,ci95_low,ci95_high
+f_match_pct,KOH,86.1,83.6,88.4
+f_match_pct,AEM,84.1,82.8,85.4
+D_tot_fold_matched_ci,KOH,,11.53,17.88
+D_str_fold_matched_ci,KOH,,7.95,11.79

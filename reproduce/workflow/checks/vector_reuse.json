@@ -1,0 +1,86 @@
+[
+  {
+    "source_page_sha256": "8468cc010be93463a863e9ca09c0b2d9d0755021e5a3a1470066c590c38ed593",
+    "source_plot_rect": [
+      76.3049,
+      26.7559,
+      173.7661,
+      178.8813
+    ],
+    "retained_paths": 108,
+    "normalized_path_sha256": "a8c27687c63440a3b59334ca7e96b3168e5e4d3939926a3c1a4b01653d74ee1a",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "6efba52f57e728c62a2b7ed36aadf725c6d05e74989b4931d706d4f036795459",
+    "source_plot_rect": [
+      204.9534,
+      26.7559,
+      302.4143,
+      178.8813
+    ],
+    "retained_paths": 110,
+    "normalized_path_sha256": "63c7ca9e6855bebbad4f644acab560a5ddac70dbb19c19d9f7247fe42fdb7e11",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "5d53d1ece6bc7dfa7903560efdc4c23a9cbe4aff224f85379087d4fb4d1b9d75",
+    "source_plot_rect": [
+      333.6018,
+      26.7559,
+      431.0631,
+      178.8813
+    ],
+    "retained_paths": 113,
+    "normalized_path_sha256": "e0a2ff62d1dbe5d4ebc825430087e4f08cc9b77c7af3be49246f969987bba126",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "e9855ac7c1b96130f668995452e66ba9a185092c9c3117dda833ddcaac14cf5f",
+    "source_plot_rect": [
+      86.1045,
+      37.6695,
+      236.0865,
+      131.4547
+    ],
+    "retained_paths": 597,
+    "normalized_path_sha256": "24a3063d7c016ab7abebfc220299deb9a5ca36fd2cae3c3a22b721d5cfaac3c8",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "3c150dc456616e909363134cc19d224ae75089daa85b1c6082b99393ed8daf51",
+    "source_plot_rect": [
+      281.0811,
+      37.6695,
+      431.0631,
+      131.4547
+    ],
+    "retained_paths": 72,
+    "normalized_path_sha256": "916fdf243208ae1d7e9fe51c3a877808d5379df7fb5ba9341ec29cc549527406",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "6e80270defb20df4ce494225b8b68a0737ae61aeddaf40e6bd3f362213e9c351",
+    "source_plot_rect": [
+      86.1045,
+      163.3417,
+      236.0865,
+      257.1269
+    ],
+    "retained_paths": 57,
+    "normalized_path_sha256": "a7f11ddd60ac64fbe2c7848279af7092eb7fd1633b994a9bef0b42ccace0c8f8",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  },
+  {
+    "source_page_sha256": "17d55ecb095c8f16717602eaff25dd2408e4bb4301f7ac10048f088a41c09b7b",
+    "source_plot_rect": [
+      281.0811,
+      163.3417,
+      431.0631,
+      257.1269
+    ],
+    "retained_paths": 40,
+    "normalized_path_sha256": "cec575df9d0dea3f7e094cc70514cde44fd65abca858cfcb8a77f560e9f5120a",
+    "operation": "Exact drawing primitives; affine relayout only; no digitization/refit"
+  }
+]

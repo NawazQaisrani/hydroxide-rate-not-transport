@@ -1,0 +1,81 @@
+[
+  {
+    "figure": "FigS1_construction_controls",
+    "mode": "numerical tables",
+    "sources": [
+      "boundary.csv",
+      "filtering.csv"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS2_return_controls",
+    "mode": "numerical tables",
+    "sources": [
+      "return_sides.csv",
+      "return_cutoffs.csv",
+      "return_lifetimes.csv",
+      "return_reference.csv"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS3_cross_convergence",
+    "mode": "numerical tables",
+    "sources": [
+      "cross_cutoffs_KOH.csv",
+      "cross_cutoffs_AEM.csv",
+      "conditions.csv"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS4_fit_window_checks",
+    "mode": "numerical tables",
+    "sources": [
+      "fit_windows.csv",
+      "local_slopes.csv"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS5_single_oxygen_endpoints",
+    "mode": "schematic and reused exact vector curves",
+    "sources": [
+      "legacy/endpoint_time_original.pdf"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS6_raw_transfer_correlations",
+    "mode": "reused exact vector curves; updated typography and palette",
+    "sources": [
+      "legacy/raw_memory_original.pdf"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  },
+  {
+    "figure": "FigS7_covariance_channels",
+    "mode": "numerical tables",
+    "sources": [
+      "channels_KOH.csv",
+      "channels_AEM.csv",
+      "conditions.csv"
+    ],
+    "width_mm": 170,
+    "panel_ratio": 1.4,
+    "issues": []
+  }
+]

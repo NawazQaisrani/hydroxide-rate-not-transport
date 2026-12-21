@@ -1,0 +1,7 @@
+environment,metric,rich_mean,poor_mean,difference,ci025,ci975,definition
+KOH,observed_return,0.32619526787229675,0.6458342175681078,0.319638949695811,0.30853982971240007,0.33105323717177065,Independent block bootstrap across conditions; observed and reference values paired within each block
+KOH,reference_return,0.2317285213641446,0.5292461106606344,0.29751758929648986,0.2904073315106913,0.30451196509335293,Independent block bootstrap across conditions; observed and reference values paired within each block
+KOH,excess_return,0.09446674650815216,0.1165881069074732,0.02212136039932104,0.013638055266818402,0.030802018227023605,Independent block bootstrap across conditions; observed and reference values paired within each block
+AEM,observed_return,0.303184405407424,0.5608677971667712,0.2576833917593472,0.24510597580154725,0.26980269721353556,Independent block bootstrap across conditions; observed and reference values paired within each block
+AEM,reference_return,0.2245668161664554,0.385882226203624,0.1613154100371686,0.1501355305962002,0.17237658437835102,Independent block bootstrap across conditions; observed and reference values paired within each block
+AEM,excess_return,0.0786175892409686,0.17498557096314712,0.09636798172217853,0.08990756067578984,0.10302408416399707,Independent block bootstrap across conditions; observed and reference values paired within each block

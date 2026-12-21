@@ -1,0 +1,100 @@
+{
+  "schema_version": "0.4.0",
+  "system_id": "AEM_T350K_lambda10",
+  "temperature_K": 350.0,
+  "lambda": 10,
+  "trajectory": "trajectories/AEM/T350K/lambda10/md_traj.xyz",
+  "pbc": "trajectories/AEM/T350K/lambda10/pbc",
+  "source_sha256_manifest": "trajectories/AEM/T350K/lambda10/SOURCE_SHA256SUMS",
+  "output_root": "results/AEM/T350K/lambda10",
+  "max_frames": 4363042,
+  "max_source_frames": 4363043,
+  "skip_source_frames": [
+    659175
+  ],
+  "segment_start_source_frames": [
+    0,
+    2590738
+  ],
+  "expected_segments": 2,
+  "saved_dt_fs": 5.0,
+  "polymer_atoms": 484,
+  "expected_atoms": 716,
+  "expected_polymer_h": 256,
+  "expected_aqueous_o": 80,
+  "nominal_defects": 8,
+  "oh_cutoff_A": 1.3,
+  "ch_cutoff_A": 1.35,
+  "block_ps": 1000.0,
+  "commitment_ps": 1.0,
+  "lags_ps": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    70.0,
+    100.0
+  ],
+  "fit_window_ps": [
+    10.0,
+    100.0
+  ],
+  "pair_memory_kmax": 30,
+  "boundary_kmax": 20,
+  "residence_bins_ps": [
+    0.0,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "residence_thresholds_ps": [
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "survival_lags_ps": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "environment_enabled": true,
+  "environment_candidate_max_distance_A": 3.5,
+  "environment_hbond_distance_A": 3.3,
+  "environment_hbond_angle_deg": 130.0,
+  "environment_shell_A": 4.3,
+  "environment_n_contact_A": 4.0,
+  "environment_null_distance_A": 3.3,
+  "environment_null_angle_deg": 130.0,
+  "environment_min_target_coverage": 0.9,
+  "reblock_factors": [
+    1,
+    2,
+    4,
+    5,
+    10
+  ],
+  "progress_frames": 25000,
+  "hdf5_chunk_frames": 2000,
+  "strict_ledger": true
+}

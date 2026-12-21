@@ -1,0 +1,649 @@
+condition,metric,ensemble,definition,n_blocks,mean,sem
+1koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.2820941569127594,0.028398728160006045
+1koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.3402832221479096,0.03256980223753527
+1koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,4.5268999999999995,0.07695863968536748
+1koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.9687999999999999,0.013755645305756386
+1koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.06129738511359931,0.0053393034429109025
+1koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.06148537332545334,0.00553381653586499
+1koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,1.0010344909683533,0.005654263374168413
+1koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.42861244695807976,0.007411426740496329
+1koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.14446455317059548,0.014397075831351094
+1koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,10,12.102095765883352,0.07079636675036455
+1koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,10,3.968438082203778,0.03388614033395989
+1koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,6.040770418642656,0.006084116100012504
+1koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,2.092887265036917,0.04960053895208536
+1koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,10,1.0315664840758019,0.014344100629928686
+1koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,10,4.0880220000000005,0.006071720568888769
+1koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.67415,0.005666044083446185
+1koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.054472,0.001907906822788902
+1koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.06565599999999999,0.0026724301051040916
+1koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,10,3.522533330303188,0.007684640371033894
+1koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.46664138096557517,0.0067288307918457755
+1koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.2844012064020621,0.0038336235256324546
+1koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.21350589814339563,0.004830078916271528
+1koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.002399672575925874,0.0008212786486176551
+1koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.4041666666666667,0.11294005644237277
+1koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.5819444444444444,0.11254898012727434
+1koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.9779236111111111,0.5745618809507045
+1koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.9648809385792392,0.0022367398325240607
+1koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3353668960527646,0.005092847857711817
+1koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.35201867339548765,0.006092649792613511
+1koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.027552934657148,0.015792260902216193
+1koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.41877718161516525,0.005553086792689681
+1koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3510961147769566,0.008345616940587035
+1koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.31018511453872927,0.010847143038147718
+1koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.9117205764426786,0.017420645556227767
+1koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.398019593693601,0.004317304086692427
+1koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.33630327656361814,0.006922234702383197
+1koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.33239068199951605,0.011608808575065245
+1koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.9513840661501595,0.017671859079818462
+1koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,10,0.6467527634410988,0.005962830403697468
+1koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,10,0.32619526787229675,0.005063054930111338
+1koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.2317285213641446,0.0016456856668912595
+1koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,10,0.5040623133380119,0.0050012665993138675
+1koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.3583006837706237,0.0023021730071107163
+1koh,coverage,all classified exits,Uniform donor selection retains observed exit side,10,0.9985450481518237,0.0005500993178153979
+1koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,10,2.7137953212631096,0.012116416856409785
+1koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,10,0.09446674650815216,0.0037715081451079966
+1koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",10,1.4071129556882065,0.014425333514215866
+1koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",10,-0.45167082964706856,0.00971546942266804
+1koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-7.429221695531529,0.11657097292078718
+1koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-2.381598946794589,0.04524962234529653
+1koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-12.350166471946988,0.07285400639614564
+1koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-4.026679224454381,0.07698081076675202
+1koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,1.7529990642457718,0.07919331648956045
+1koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,0.6182413313041549,0.026374167841939352
+2koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.261751296373068,0.022740472544275116
+2koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.34053405389998936,0.014548943848703172
+2koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,4.349928571428571,0.04387379472926379
+2koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.9202857142857143,0.012259523578318492
+2koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.059243249312848696,0.005005376111007553
+2koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.05946405020880182,0.005132792230268779
+2koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,1.002684651583912,0.0037928551967293584
+2koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.4198057417319326,0.0031673844563720093
+2koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,7,0.14191356583343293,0.012729804901794234
+2koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,7,12.039163959891159,0.029510411869514926
+2koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,7,3.9837863766319486,0.017272636965136198
+2koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,7,6.051791830243357,0.0024821274208190686
+2koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,7,2.0035857530158534,0.016833864768100396
+2koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,7,1.08554891041334,0.013992136988363124
+2koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,7,4.113175714285714,0.0032816131755607513
+2koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.6556928571428572,0.003732714902616807
+2koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.05482571428571429,0.0012537806771499387
+2koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.06273571428571428,0.0012454734367430941
+2koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,7,3.5334888894126153,0.004496773205403348
+2koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.4687866477699783,0.004708816617870755
+2koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.2776370101781058,0.0037373486783061414
+2koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,7,0.20736508436747503,0.002469749746429784
+2koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,7,0.00484912900179794,0.0007795918253792129
+2koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.29557823129251704,0.05618151224530983
+2koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.6554421768707482,0.07156961563181054
+2koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.7011054421768707,0.11831739532717873
+2koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,7,0.9609345509045282,0.0012540678467149737
+2koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.32805102713816614,0.003085392234311419
+2koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.35393994374261345,0.0021497097393309893
+2koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,1.0821018024715363,0.012946497957015655
+2koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,7,0.3995061899443857,0.005008796676878306
+2koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.3499121517061819,0.004136695084380784
+2koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.30916412076444566,0.005773682300299611
+2koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.9556446733729081,0.021360733125121847
+2koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,7,0.39594826557310503,0.004888782561697293
+2koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.32914051445905423,0.005903592236820713
+2koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,0.3300526861165355,0.00746230951109827
+2koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,7,1.0117231079080402,0.022524367508776934
+2koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,7,0.6448616621697931,0.00249826582111064
+2koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,7,0.3175885316593147,0.003105519106034248
+2koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,7,0.23052090444944098,0.0020605533847070315
+2koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,7,0.49235644942469065,0.00475713652746397
+2koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,7,0.35737551160794184,0.0031260807041695858
+2koh,coverage,all classified exits,Uniform donor selection retains observed exit side,7,0.9985982620626189,0.0002322761435231189
+2koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,7,2.7135846286957803,0.014526265346261674
+2koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,7,0.0870676272098738,0.0021845702209947995
+2koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",7,1.3778428498480901,0.00996817748355782
+2koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",7,-0.45255985718521874,0.006844550510338424
+2koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,7,-7.623707177046997,0.05220477974690573
+2koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,7,-2.498217194072858,0.0360915512453582
+2koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,7,-12.00513691703156,0.07706770712981251
+2koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,7,-3.8066946479932953,0.03918254884931308
+2koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,7,1.568720139562685,0.09554150541902295
+2koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,7,0.5577955764507628,0.035579067492147586
+4koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.23738554401455889,0.011836459553369226
+4koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.2997887275709269,0.014754611197871212
+4koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,3.9056249999999997,0.0367857576282685
+4koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.7910625,0.006549221259595899
+4koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.060270918147181385,0.0031708901541951805
+4koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.06015171454148764,0.003119681878889621
+4koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.998272751830669,0.0027764225144571333
+4koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.4037160648261141,0.004038120274833114
+4koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,8,0.14940574506021856,0.008755902148751417
+4koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,8,12.086959344071746,0.037374243798953065
+4koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,8,4.027268475297796,0.019544756688335066
+4koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,8,6.063192858713858,0.006732289683088108
+4koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,8,1.9964980100600915,0.025435634637671678
+4koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,8,1.2613098156472993,0.010413622149937747
+4koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,8,4.137950625,0.003141523236865833
+4koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.6386925,0.0026339724209424966
+4koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.053873750000000005,0.0007918506521795276
+4koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.05999,0.0008738282971254383
+4koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,8,3.5365778487135837,0.0038456764713438152
+4koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.4691736390622756,0.0034128683408114293
+4koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.27794275949570774,0.002910076610298994
+4koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,8,0.19654131494523688,0.0015227773373765162
+4koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,8,0.007532767427469668,0.0008990533786042365
+4koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.2542748782671995,0.01603466799056475
+4koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.6960167946860867,0.017947715273351334
+4koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.8335130125279502,0.0756098966121889
+4koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,8,0.9540125095650878,0.001078144988479625
+4koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.34055631926412244,0.0036071162442234896
+4koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.3465735210457514,0.0032807965584959265
+4koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,1.2515155725071279,0.009475769877539864
+4koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,8,0.39200741545346574,0.0036143236182968447
+4koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.3489836249607602,0.004725503726828803
+4koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.3060812013511022,0.002732056963171686
+4koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,1.1310341286402215,0.00993397237306943
+4koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,8,0.39220740207224514,0.004943517278495407
+4koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.34308740643222696,0.004157041334801128
+4koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,0.3234269923216267,0.004007316829534878
+4koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,8,1.1883500145302148,0.00932589854268985
+4koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,8,0.6509952569151198,0.003180646765963591
+4koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,8,0.32855657197535026,0.0036000356071423014
+4koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,8,0.2277915598249547,0.0011446433148026229
+4koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,8,0.5042743973194864,0.005124408097399212
+4koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,8,0.3496242603528727,0.001268840672186225
+4koh,coverage,all classified exits,Uniform donor selection retains observed exit side,8,0.9980981346185911,0.0003526490423625984
+4koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,8,2.739301505056276,0.003486496793984771
+4koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,8,0.10076501215039557,0.003212764776410757
+4koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",8,1.442342652860539,0.013764530082952836
+4koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",8,-0.4648896690488712,0.005806640244253384
+4koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,8,-7.415182711907789,0.06226664122732461
+4koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,8,-2.3942644785826377,0.029627506713508885
+4koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,8,-12.180200070328176,0.06642929284496608
+4koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,8,-3.995967315327049,0.0558038107305532
+4koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,8,1.7324658586432102,0.04074253451700378
+4koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,8,0.6048884238706971,0.01653993964482811
+10koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.1277583774368115,0.0038809001951208423
+10koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.16554032507159602,0.006145885088318486
+10koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,3.18714,0.013914973549701377
+10koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.5600099999999999,0.0031344483831555812
+10koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.039772959206998,0.001078296080143005
+10koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.03974049920754105,0.0011238404125507482
+10koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.99895682638994,0.0024795872477351827
+10koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.36277816269458596,0.001736259504758625
+10koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.10961741726043062,0.003358218570130056
+10koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,10,12.489588113591143,0.02453686659200997
+10koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,10,4.317122365068125,0.008853291606259295
+10koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,6.048206236605311,0.0071112037765225
+10koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,2.124259511917706,0.01560487812220391
+10koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,10,1.7776790391469675,0.009772817279325
+10koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,10,4.133353199999999,0.0040255939211224605
+10koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.5717517999999999,0.001957808058915767
+10koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.076365,0.0009646588458563422
+10koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.0725128,0.0008870459940474095
+10koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,10,3.4249979314074253,0.0026769699212120116
+10koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.3923119990690016,0.0023082476736818293
+10koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.3163405002168155,0.0019896490846450024
+10koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.18916363328053082,0.0011498167871925574
+10koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.025266244841295894,0.0011088513549913123
+10koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.37723127901332304,0.010617117683065645
+10koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.5746871827323832,0.008973208383272719
+10koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.0592743911516482,0.05694496702091486
+10koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.940613721032264,0.0011641205766015736
+10koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3915054272958599,0.002111721163972805
+10koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3021228707992871,0.0013091005589808695
+10koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.7477317598606894,0.009063969177826441
+10koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.3777106422713454,0.0018390497338286779
+10koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3852528689600367,0.003406120800956849
+10koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.293088225207804,0.002443234907354802
+10koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.6648329026153483,0.016440502328378317
+10koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.42060463643818125,0.0028336013676377825
+10koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.3888084418615622,0.003200659757167438
+10koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.27621585824544864,0.0027274413737570944
+10koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.6784757214096664,0.014489906040566587
+10koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,10,0.6955870587429942,0.001197893015220839
+10koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,10,0.3734095616366596,0.0018759592872579754
+10koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.24945421775142984,0.0009277507655184312
+10koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,10,0.5365146166526874,0.0030941286286620302
+10koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.35839878385767426,0.001209446274108484
+10koh,coverage,all classified exits,Uniform donor selection retains observed exit side,10,0.998263730509886,0.0002532374278302633
+10koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,10,2.680384634329753,0.005053984448705392
+10koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,10,0.12395534388522973,0.002329891292969475
+10koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",10,1.4971691928544306,0.010662532124627666
+10koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",10,-0.5285214996606122,0.004724715693788067
+10koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-7.462487672496385,0.04013839139951056
+10koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-2.4078737864002613,0.019544462590109127
+10koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-12.397551952521114,0.04521214818855271
+10koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-4.622609082809232,0.024998127058619615
+10koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,1.591293139255424,0.02338249166346211
+10koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,0.484473050166957,0.00774395426420808
+18koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.052544649747101525,0.002876714737451194
+18koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.059446176330268205,0.0033347225909172292
+18koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,3.2013833333333332,0.03870423218671617
+18koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.40634999999999993,0.006255154527417017
+18koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.016341100628505942,0.0007482725922534888
+18koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.01632342595583066,0.0007497157420882738
+18koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.9988407521806264,0.0030752882727815424
+18koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.2824911958579969,0.001962688494841538
+18koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.0577123374938846,0.0024149064582002517
+18koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,10,13.383436504318587,0.03246986045648951
+18koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,10,4.802869218130469,0.014104822234104584
+18koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,6.023390558312149,0.008463498896905234
+18koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,2.5571767278759685,0.02253980149909426
+18koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,10,2.4472528456007536,0.036830268572041684
+18koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,10,3.7267165555555537,0.009344838193506821
+18koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.4607958888888888,0.0030282685571208163
+18koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.19400533333333322,0.0027423997571440167
+18koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.14894244444444443,0.0016634398788212003
+18koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,10,2.924927429133545,0.0046305340438807605
+18koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.17730864693720824,0.001967094061752814
+18koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.3317880496329751,0.0022695811938211684
+18koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.20585855368894754,0.0012146306043396664
+18koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.133319721144819,0.002625978620577584
+18koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.5845672035042855,0.006578392035267901
+18koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.35883086101405276,0.006143977967318379
+18koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,1.4036361453038624,0.030467014890386196
+18koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.9394546862431312,0.0012115330235720697
+18koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.5179737064378445,0.003543873660095579
+18koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.2164429958999523,0.0021395248867917644
+18koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.3892595886356607,0.03609876369776492
+18koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.22630607520463863,0.001515414249248481
+18koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.44312449367688006,0.0037243588551539265
+18koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.2969297210657064,0.00451253472324531
+18koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.6468126147135687,0.04324673496969819
+18koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.5383684771321918,0.001816350389797738
+18koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.5130665353030605,0.004241543157664348
+18koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.19357414041927648,0.0025764827392290536
+18koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.3691071232049246,0.03362694138317146
+18koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,10,0.779786342481881,0.0021650822726127466
+18koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,10,0.4966814302771504,0.003910144466826326
+18koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.3523188531260134,0.0015440713526275402
+18koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,10,0.6363386639377583,0.003918385618739032
+18koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.45142892259102724,0.0018774131761203651
+18koh,coverage,all classified exits,Uniform donor selection retains observed exit side,10,0.9980504846119034,0.00021545238687044902
+18koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,10,2.276359630015521,0.006906605942247006
+18koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,10,0.14436257715113707,0.0030859707478893762
+18koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",10,1.4096978370899136,0.00830303098989757
+18koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",10,-0.6866837737536955,0.004482736114912864
+18koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-7.568088814035986,0.03264398770620799
+18koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-2.1479747306012493,0.023846516061765497
+18koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-13.195982499163017,0.035755736250569825
+18koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-6.5436853000645545,0.05630010899867789
+18koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,1.6960677656163263,0.03545148180640412
+18koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,0.37365036162489007,0.008522701225850342
+25koh,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.02939072232657277,0.0012183097404207866
+25koh,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.02377805423685514,0.001693269448152514
+25koh,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,3.4325319999999997,0.02555030805641643
+25koh,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.336688,0.0035629640594438882
+25koh,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.00851519291820895,0.0003120546613999671
+25koh,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.00854561279489231,0.0003205294154859253
+25koh,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,1.003318295058709,0.0028269209617528364
+25koh,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.23202431741886445,0.0028425442012441574
+25koh,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,10,0.036905053815575135,0.0015208631988855381
+25koh,G0,complete same-block pair residences,Entry excluded; terminal exit included,10,14.199064043210962,0.05876433407048067
+25koh,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,10,5.160330093805372,0.01601682455185891
+25koh,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,6.008160244524889,0.00465209950159211
+25koh,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,10,3.030573704880699,0.04641007012073219
+25koh,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,10,2.934298767470833,0.031499647055586895
+25koh,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,10,2.9596429599999996,0.004402705065933916
+25koh,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.19596016,0.0027332430965267443
+25koh,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.28538984,0.0034520949584982306
+25koh,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.23580320000000002,0.00261380273335401
+25koh,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,10,2.2961468744150677,0.007689377221591206
+25koh,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.03698470464169218,0.0006146990571955631
+25koh,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.15224951084087174,0.003549717196714912
+25koh,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,10,0.17973496733075828,0.003353116025354095
+25koh,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.4025024409959325,0.007422734524908543
+25koh,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.7325550219067019,0.004598223433141263
+25koh,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.20964812841244593,0.003595781677036628
+25koh,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.1153076302233798,0.038513676895204525
+25koh,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.926565183885755,0.0019193786817183905
+25koh,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.6662923357865133,0.003141430267847586
+25koh,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.156611860567877,0.0027968325963016404
+25koh,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.8475629312551374,0.02718035775011521
+25koh,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.04544762140635945,0.001017653731996448
+25koh,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.49344188881809325,0.009315354647527228
+25koh,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.34115955353176997,0.00803943386570797
+25koh,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,3.8689136674673463,0.07818301818315405
+25koh,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,10,0.7091155795621619,0.0028802397926854947
+25koh,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.6648424704018047,0.003930676133560903
+25koh,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,0.13518710827297545,0.00222592889444454
+25koh,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,10,2.9325478924228143,0.0349339235330234
+25koh,P_A_side,all classified exits,Uniform donor selection retains observed exit side,10,0.839271376612133,0.0027727981899603777
+25koh,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,10,0.6458342175681078,0.0034000615157971557
+25koh,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.5292461106606344,0.0034021604985727248
+25koh,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,10,0.7687992894774489,0.0033919178684146817
+25koh,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,10,0.6300273549756553,0.003901896499912691
+25koh,coverage,all classified exits,Uniform donor selection retains observed exit side,10,0.9983304914917903,0.00011363566531815863
+25koh,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,10,1.7173471652052252,0.007323675476538174
+25koh,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,10,0.1165881069074732,0.00261579425131172
+25koh,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",10,1.2204870558092806,0.005737159317583634
+25koh,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",10,-0.8020915219439354,0.006691841363911439
+25koh,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-7.715245926036786,0.04281448824495923
+25koh,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-1.4989894321026456,0.023886414618187524
+25koh,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,-14.07852836823804,0.07206391346133635
+25koh,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,-9.078070621684812,0.08703457944724322
+25koh,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,10,1.9558978802725673,0.06332855412813027
+25koh,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,10,0.31480138292556803,0.01136556064127954
+AEM_T350K_lambda50,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.33119689765286725,0.010282960126805492
+AEM_T350K_lambda50,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.44724993389695405,0.016863830717954265
+AEM_T350K_lambda50,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,4.887747906839226,0.04585981391093068
+AEM_T350K_lambda50,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,1.1551092586246288,0.006798879910601807
+AEM_T350K_lambda50,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.06724609872406692,0.001664909641626086
+AEM_T350K_lambda50,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.06710301011048128,0.001626315087280736
+AEM_T350K_lambda50,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.9979448042132649,0.0028487767765727023
+AEM_T350K_lambda50,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.45439374365004354,0.00383453758118673
+AEM_T350K_lambda50,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,5,0.14779718564801922,0.0045179495910255656
+AEM_T350K_lambda50,G0,complete same-block pair residences,Entry excluded; terminal exit included,5,11.640746045105896,0.05894169108878252
+AEM_T350K_lambda50,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,5,3.7709397536100324,0.028292612790777584
+AEM_T350K_lambda50,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,5,6.036946682921025,0.001848891165366311
+AEM_T350K_lambda50,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,5,1.832859608574838,0.03453716365483242
+AEM_T350K_lambda50,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,5,0.8640568761183637,0.005150649740332509
+AEM_T350K_lambda50,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,5,4.024073616362874,0.003310196251260276
+AEM_T350K_lambda50,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.6518691893783437,0.003142085714760252
+AEM_T350K_lambda50,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.061248559512319,0.0011526266817641054
+AEM_T350K_lambda50,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.10216259833932048,0.00237631930194339
+AEM_T350K_lambda50,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,5,3.467787063319894,0.004382615741735717
+AEM_T350K_lambda50,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.41512648805665525,0.0039869851415730104
+AEM_T350K_lambda50,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.2850502913729628,0.0010146151454764499
+AEM_T350K_lambda50,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,5,0.263354004283917,0.0035533709620784023
+AEM_T350K_lambda50,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,5,0.003253600260873027,0.00021336520847175099
+AEM_T350K_lambda50,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.21789942771366916,0.03925618563799144
+AEM_T350K_lambda50,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.712483347405948,0.043929805036070045
+AEM_T350K_lambda50,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.6021359977483816,0.07076399927855878
+AEM_T350K_lambda50,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,5,0.95450787157252,0.0008271477126316252
+AEM_T350K_lambda50,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.3147693048396123,0.004114882909774865
+AEM_T350K_lambda50,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.385161527661095,0.004379315487662204
+AEM_T350K_lambda50,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.8608228078501712,0.004925234224491729
+AEM_T350K_lambda50,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,5,0.3999999014070027,0.002314457587132919
+AEM_T350K_lambda50,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.32656629365092527,0.00440443868584375
+AEM_T350K_lambda50,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.3474263147160768,0.005103321579200281
+AEM_T350K_lambda50,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.751308476935447,0.010607126351600793
+AEM_T350K_lambda50,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,5,0.409457305378693,0.0033833475591661484
+AEM_T350K_lambda50,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.3134212362386548,0.004921598511227896
+AEM_T350K_lambda50,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.37068447600337784,0.005133177103444577
+AEM_T350K_lambda50,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,5,0.8062398708534182,0.004132676538406229
+AEM_T350K_lambda50,P_A_side,all classified exits,Uniform donor selection retains observed exit side,5,0.6112466737059437,0.004551895423982977
+AEM_T350K_lambda50,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,5,0.303184405407424,0.0035603780728790577
+AEM_T350K_lambda50,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,5,0.2245668161664554,0.0025720680954991176
+AEM_T350K_lambda50,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,5,0.495586691182465,0.0030537593268843534
+AEM_T350K_lambda50,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,5,0.3670727309820465,0.0018132481876839807
+AEM_T350K_lambda50,coverage,all classified exits,Uniform donor selection retains observed exit side,5,0.9971606990659803,0.0002884979188411318
+AEM_T350K_lambda50,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,5,2.633318419846114,0.008716008419299226
+AEM_T350K_lambda50,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,5,0.0786175892409686,0.001887145861593089
+AEM_T350K_lambda50,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",5,1.3501731300591435,0.008380206932355666
+AEM_T350K_lambda50,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",5,-0.423843788486612,0.006470284286218003
+AEM_T350K_lambda50,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,5,-7.406302378531391,0.058540566472504565
+AEM_T350K_lambda50,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,5,-2.2892417833241283,0.033564596984757306
+AEM_T350K_lambda50,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,5,-11.716585196347925,0.06983946481825443
+AEM_T350K_lambda50,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,5,-3.5430925589784663,0.05593644469980153
+AEM_T350K_lambda50,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,5,1.53030039616486,0.02924744654563991
+AEM_T350K_lambda50,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,5,0.5945724765749647,0.012040670940182505
+AEM_T350K_lambda20,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.1967144395465401,0.0037336112059798356
+AEM_T350K_lambda20,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.2009346839079286,0.006904461627764477
+AEM_T350K_lambda20,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,5.294888157608138,0.03745191087962782
+AEM_T350K_lambda20,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,1.08662575804587,0.00769568734714633
+AEM_T350K_lambda20,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.036818225562349934,0.0006741216843613029
+AEM_T350K_lambda20,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.03677612376304295,0.0006947217497485188
+AEM_T350K_lambda20,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.9987503355909595,0.002275214625708569
+AEM_T350K_lambda20,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.40611676181023887,0.0017322441621638411
+AEM_T350K_lambda20,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.09060462144601529,0.0018553802528111754
+AEM_T350K_lambda20,G0,complete same-block pair residences,Entry excluded; terminal exit included,15,11.99696751627213,0.020904717089237416
+AEM_T350K_lambda20,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,15,4.018451474180709,0.010430951427389186
+AEM_T350K_lambda20,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,15,6.043470046792205,0.0024019986900660198
+AEM_T350K_lambda20,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,15,1.9350459952992163,0.014435732524300264
+AEM_T350K_lambda20,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,15,0.918420591175736,0.006500399593275621
+AEM_T350K_lambda20,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,15,3.8521652391977974,0.005871092904575505
+AEM_T350K_lambda20,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.6397837444100244,0.0024616944109474835
+AEM_T350K_lambda20,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.06837747984059228,0.0009132679407135362
+AEM_T350K_lambda20,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.18434874826285017,0.002929640729428634
+AEM_T350K_lambda20,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,15,3.317447931792442,0.004703359447922147
+AEM_T350K_lambda20,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.3051374895916014,0.0037962425974708415
+AEM_T350K_lambda20,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.27234707108158296,0.0023579068837019917
+AEM_T350K_lambda20,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.39540604973714294,0.0046358632279680225
+AEM_T350K_lambda20,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.008144575056810887,0.00035558959769984905
+AEM_T350K_lambda20,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.31348516079088956,0.01617431524027402
+AEM_T350K_lambda20,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.6368110995089065,0.01768169378408678
+AEM_T350K_lambda20,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.5388731942391085,0.03197552142556414
+AEM_T350K_lambda20,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.9636048171414232,0.0006599261907398603
+AEM_T350K_lambda20,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.39306594959239466,0.0020664688541268653
+AEM_T350K_lambda20,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.34607295106988784,0.0017444878532088296
+AEM_T350K_lambda20,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.9105704560521205,0.0063550337074607674
+AEM_T350K_lambda20,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.39373244399876073,0.002527558871035513
+AEM_T350K_lambda20,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.3980896854892996,0.0020344409755556126
+AEM_T350K_lambda20,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.3184278087182364,0.002510386990699934
+AEM_T350K_lambda20,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.7974392892472036,0.00661858494072643
+AEM_T350K_lambda20,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.45447197524115085,0.00228282889089616
+AEM_T350K_lambda20,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.3876589509014545,0.0025510434230278114
+AEM_T350K_lambda20,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.33706508782409145,0.0025840857676476775
+AEM_T350K_lambda20,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.8761671640591386,0.009308806177056497
+AEM_T350K_lambda20,P_A_side,all classified exits,Uniform donor selection retains observed exit side,15,0.6504167939619757,0.0018065588688391087
+AEM_T350K_lambda20,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,15,0.3822383448034172,0.002114013192644118
+AEM_T350K_lambda20,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,15,0.26315820250132077,0.0013016483409121651
+AEM_T350K_lambda20,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,15,0.5869599133145698,0.0024485599284983883
+AEM_T350K_lambda20,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,15,0.404098733019484,0.001295077151230837
+AEM_T350K_lambda20,coverage,all classified exits,Uniform donor selection retains observed exit side,15,0.996817376051722,0.00022118212071916882
+AEM_T350K_lambda20,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,15,2.4424830603893897,0.006723751693789858
+AEM_T350K_lambda20,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,15,0.11908014230209645,0.0012083525514884359
+AEM_T350K_lambda20,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",15,1.4525273511957972,0.004192071438894826
+AEM_T350K_lambda20,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",15,-0.48605430268429684,0.0022738505575290633
+AEM_T350K_lambda20,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,-7.4183753575426605,0.028058072671908813
+AEM_T350K_lambda20,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,-1.997026340310408,0.015138767346218667
+AEM_T350K_lambda20,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,-11.954683649446809,0.030356612328229383
+AEM_T350K_lambda20,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,-4.5568502075774315,0.03217762066393059
+AEM_T350K_lambda20,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,1.2881515897424791,0.02768827787468743
+AEM_T350K_lambda20,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,0.44997944090888375,0.00842288939351143
+AEM_T350K_lambda15,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.1245859673050876,0.0030463684927901475
+AEM_T350K_lambda15,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.1103947814688058,0.0044729004559955834
+AEM_T350K_lambda15,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,5.4534771652874845,0.03479496944070579
+AEM_T350K_lambda15,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.9832268008535957,0.00701722759801036
+AEM_T350K_lambda15,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.02259014133969501,0.0005642397303143742
+AEM_T350K_lambda15,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.022629533217102992,0.0005879605666252163
+AEM_T350K_lambda15,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,1.001443917424482,0.0019744387644763783
+AEM_T350K_lambda15,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.36759753086895863,0.00135884026425038
+AEM_T350K_lambda15,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,15,0.06159791230572642,0.0016893368577151613
+AEM_T350K_lambda15,G0,complete same-block pair residences,Entry excluded; terminal exit included,15,12.359439508142431,0.020651135693524673
+AEM_T350K_lambda15,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,15,4.263655161064312,0.008566176445366449
+AEM_T350K_lambda15,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,15,6.040877578468687,0.0020594346647225545
+AEM_T350K_lambda15,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,15,2.0549067686094316,0.015259520813047078
+AEM_T350K_lambda15,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,15,1.0141979535882408,0.0070801448149441166
+AEM_T350K_lambda15,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,15,3.7225633991094984,0.0036640190602653657
+AEM_T350K_lambda15,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.5928777946593151,0.0024137382589667256
+AEM_T350K_lambda15,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.0797171000147186,0.0009230601254694398
+AEM_T350K_lambda15,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.25762689414315815,0.0025414090884021924
+AEM_T350K_lambda15,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,15,3.2147574848055367,0.0025495653070263685
+AEM_T350K_lambda15,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.23017031864521548,0.002397466894699169
+AEM_T350K_lambda15,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.27378222793528073,0.0022616927187194117
+AEM_T350K_lambda15,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,15,0.4594692411012829,0.002835659525441946
+AEM_T350K_lambda15,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.017705359373770064,0.000599847269388331
+AEM_T350K_lambda15,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.40327713465839327,0.012909005949681869
+AEM_T350K_lambda15,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.5577612434612822,0.013898853343053606
+AEM_T350K_lambda15,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.6552335947770069,0.032198381791332685
+AEM_T350K_lambda15,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.9680567638936318,0.0006330231432724895
+AEM_T350K_lambda15,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.4556196237255688,0.002038954657488359
+AEM_T350K_lambda15,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.30740447988993225,0.00143243840416442
+AEM_T350K_lambda15,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,1.004909125247343,0.007096256113930237
+AEM_T350K_lambda15,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.3930321841010397,0.0027981199229342012
+AEM_T350K_lambda15,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.4549729841229653,0.002291428043962015
+AEM_T350K_lambda15,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.29358524489930143,0.0024800382243407647
+AEM_T350K_lambda15,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.8829759391501165,0.010040495422784979
+AEM_T350K_lambda15,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,15,0.47920046825200285,0.0017430568882024218
+AEM_T350K_lambda15,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.44825520288485504,0.0026548175547671873
+AEM_T350K_lambda15,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.30004377580761143,0.001791442462278642
+AEM_T350K_lambda15,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,15,0.9581780592014254,0.007391598562453287
+AEM_T350K_lambda15,P_A_side,all classified exits,Uniform donor selection retains observed exit side,15,0.688835382316537,0.0013886350333243412
+AEM_T350K_lambda15,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,15,0.44483654155685864,0.0020636707406083204
+AEM_T350K_lambda15,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,15,0.29569892359643984,0.0008645307058526604
+AEM_T350K_lambda15,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,15,0.6450009056109852,0.0023756973320516366
+AEM_T350K_lambda15,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,15,0.42876603212397363,0.0008750497183736428
+AEM_T350K_lambda15,coverage,all classified exits,Uniform donor selection retains observed exit side,15,0.9971761830325249,0.00017749929631746575
+AEM_T350K_lambda15,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,15,2.320871769219084,0.003816924381521754
+AEM_T350K_lambda15,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,15,0.14913761796041877,0.0014845579424383004
+AEM_T350K_lambda15,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",15,1.5043123498995723,0.004459397417511504
+AEM_T350K_lambda15,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",15,-0.5440427235274884,0.001692384822687512
+AEM_T350K_lambda15,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,-7.437711669621527,0.026087694894638223
+AEM_T350K_lambda15,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,-1.8233584736851047,0.01153032543226606
+AEM_T350K_lambda15,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,-12.248474085651516,0.019481351653672208
+AEM_T350K_lambda15,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,-5.4334062522158435,0.028632506414200117
+AEM_T350K_lambda15,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,15,1.1344130728088075,0.02658648882945847
+AEM_T350K_lambda15,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,15,0.3529773688692122,0.008202632689184872
+AEM_T350K_lambda12,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.12151610323642459,0.002771752368500343
+AEM_T350K_lambda12,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.1148180456458591,0.0034839245675045843
+AEM_T350K_lambda12,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,5.035549587295627,0.024555018865960898
+AEM_T350K_lambda12,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.9072382272349608,0.00617775592316515
+AEM_T350K_lambda12,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.023900260125444675,0.0005774650864155012
+AEM_T350K_lambda12,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.023884736950776756,0.0005656798980774901
+AEM_T350K_lambda12,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.9996237597571478,0.0013186355204171999
+AEM_T350K_lambda12,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.3653661016905281,0.0016507958436660156
+AEM_T350K_lambda12,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,25,0.06532169220055238,0.001419068105186455
+AEM_T350K_lambda12,G0,complete same-block pair residences,Entry excluded; terminal exit included,25,12.30300709247465,0.022756826789517962
+AEM_T350K_lambda12,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,25,4.254111493279286,0.011541384714243789
+AEM_T350K_lambda12,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,25,6.044626533968551,0.0015395851117337932
+AEM_T350K_lambda12,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,25,2.0042690652268154,0.013042363237425924
+AEM_T350K_lambda12,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,25,1.0992307978012614,0.007641686015841818
+AEM_T350K_lambda12,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,25,3.770192010555764,0.005182789956505326
+AEM_T350K_lambda12,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.6103446238566076,0.002579449890180142
+AEM_T350K_lambda12,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.07377006186084065,0.0009292655365957268
+AEM_T350K_lambda12,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.23170341647673504,0.0037750404949670894
+AEM_T350K_lambda12,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,25,3.242704728269329,0.003460713653066102
+AEM_T350K_lambda12,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.2546777965812227,0.0027435741339758455
+AEM_T350K_lambda12,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.2704866012136716,0.002983209553757597
+AEM_T350K_lambda12,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,25,0.43599829831432063,0.004994290837620993
+AEM_T350K_lambda12,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,25,0.016996500084753105,0.0005242853385268366
+AEM_T350K_lambda12,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.39990008832121127,0.008748371715981956
+AEM_T350K_lambda12,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.5575072478098203,0.008096104558166967
+AEM_T350K_lambda12,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.7041607443559937,0.021573521450540253
+AEM_T350K_lambda12,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,25,0.9625613098266799,0.0005424487659738974
+AEM_T350K_lambda12,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.44117674963751924,0.002055858696554297
+AEM_T350K_lambda12,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.3101320962146758,0.0018786952233163586
+AEM_T350K_lambda12,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,1.0879005501610706,0.007565224045105126
+AEM_T350K_lambda12,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,25,0.38402297569063243,0.003031656028745331
+AEM_T350K_lambda12,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.4421408297051741,0.0025715500482494874
+AEM_T350K_lambda12,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.2923130522963265,0.0027555092200344826
+AEM_T350K_lambda12,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.9822139768682707,0.010020556105618198
+AEM_T350K_lambda12,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,25,0.47335374502664895,0.0015014213793756895
+AEM_T350K_lambda12,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.4312527554438418,0.0020715065447521946
+AEM_T350K_lambda12,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,0.3034215729601282,0.002079518848598508
+AEM_T350K_lambda12,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,25,1.0326450943339938,0.005905677587101707
+AEM_T350K_lambda12,P_A_side,all classified exits,Uniform donor selection retains observed exit side,25,0.6861961866200555,0.001883804146338073
+AEM_T350K_lambda12,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,25,0.4288501828422554,0.0020574815464623007
+AEM_T350K_lambda12,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,25,0.28551835805939524,0.0012544418039689763
+AEM_T350K_lambda12,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,25,0.6242893940578919,0.002050092111245838
+AEM_T350K_lambda12,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,25,0.41562951124255265,0.0009675158254924642
+AEM_T350K_lambda12,coverage,all classified exits,Uniform donor selection retains observed exit side,25,0.9972044502807864,0.0001589535260781111
+AEM_T350K_lambda12,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,25,2.3728844861547476,0.004181293600223481
+AEM_T350K_lambda12,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,25,0.14333182478286016,0.001157589103507033
+AEM_T350K_lambda12,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",25,1.5020440694448198,0.0036817887305791693
+AEM_T350K_lambda12,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",25,-0.5386000912518425,0.002787405339483649
+AEM_T350K_lambda12,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,25,-7.447196941489048,0.026416990013084035
+AEM_T350K_lambda12,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,25,-1.923952176344505,0.012946904860978612
+AEM_T350K_lambda12,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,25,-12.137909888051778,0.02885623967024221
+AEM_T350K_lambda12,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,25,-5.193696745140763,0.03427019072286129
+AEM_T350K_lambda12,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,25,1.0843007106850284,0.02634503259882102
+AEM_T350K_lambda12,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,25,0.34012693730820914,0.008127603632274535
+AEM_T350K_lambda10,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.10241855107042457,0.0032874741045261437
+AEM_T350K_lambda10,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.09272644289871927,0.002836656024359894
+AEM_T350K_lambda10,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,4.90408374965071,0.03097823974929721
+AEM_T350K_lambda10,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.8098984396644058,0.006690102734163223
+AEM_T350K_lambda10,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.020605871564534965,0.0006065077074135751
+AEM_T350K_lambda10,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.02063314537582434,0.0006201303988763076
+AEM_T350K_lambda10,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,1.0009917214886745,0.002424224000729912
+AEM_T350K_lambda10,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.3398744680300308,0.0018285431573040593
+AEM_T350K_lambda10,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,20,0.060742813211833634,0.0018860685889419437
+AEM_T350K_lambda10,G0,complete same-block pair residences,Entry excluded; terminal exit included,20,12.491152165998988,0.022421464093933974
+AEM_T350K_lambda10,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,20,4.3771654087522585,0.00871921579160275
+AEM_T350K_lambda10,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,20,6.046234972511209,0.0014151982132548945
+AEM_T350K_lambda10,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,20,2.0677517847355222,0.018106967625084642
+AEM_T350K_lambda10,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,20,1.231516250846648,0.010403016043273747
+AEM_T350K_lambda10,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,20,3.700378755423498,0.0047833704403454904
+AEM_T350K_lambda10,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.580934638760672,0.0035501490634712077
+AEM_T350K_lambda10,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.07526494699199018,0.0010368398879195856
+AEM_T350K_lambda10,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.27763631503682706,0.0034762281123042298
+AEM_T350K_lambda10,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,20,3.184919387314383,0.0023806744281482995
+AEM_T350K_lambda10,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.21542675706103065,0.0021044608803187197
+AEM_T350K_lambda10,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.26439157267349617,0.0024604443650296888
+AEM_T350K_lambda10,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,20,0.47132722066072635,0.0034395047109771868
+AEM_T350K_lambda10,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,20,0.024448082268243194,0.000878063341122572
+AEM_T350K_lambda10,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.3965876806744708,0.008925212056326166
+AEM_T350K_lambda10,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.5599075763861374,0.008604452901140721
+AEM_T350K_lambda10,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.8282256537197323,0.049371104454032526
+AEM_T350K_lambda10,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,20,0.962978572083742,0.0006148635448820568
+AEM_T350K_lambda10,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.465344785829304,0.0019195507432457966
+AEM_T350K_lambda10,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.29276284546199133,0.0016200797870780518
+AEM_T350K_lambda10,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,1.2162978490617489,0.009898225989549985
+AEM_T350K_lambda10,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,20,0.38073483958535675,0.002747635576890706
+AEM_T350K_lambda10,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.46941652140091755,0.0025614663193061185
+AEM_T350K_lambda10,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.27860441633927424,0.0032010381087004404
+AEM_T350K_lambda10,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,1.0868990717493896,0.011591763232186745
+AEM_T350K_lambda10,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,20,0.4843303503487909,0.0020702955839882156
+AEM_T350K_lambda10,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.4549077107489479,0.002389516098948617
+AEM_T350K_lambda10,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,0.28830047010157245,0.0015679836297528092
+AEM_T350K_lambda10,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,20,1.1618865316686757,0.013176359437616388
+AEM_T350K_lambda10,P_A_side,all classified exits,Uniform donor selection retains observed exit side,20,0.7033799744136736,0.0015352642310557888
+AEM_T350K_lambda10,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,20,0.45259093674532275,0.0020026828898324096
+AEM_T350K_lambda10,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,20,0.3015303185315152,0.0010691748455015375
+AEM_T350K_lambda10,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,20,0.6427201491417041,0.0021259242088904834
+AEM_T350K_lambda10,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,20,0.4281995588611555,0.000831957279474612
+AEM_T350K_lambda10,coverage,all classified exits,Uniform donor selection retains observed exit side,20,0.9973098346123332,0.0001517971256690095
+AEM_T350K_lambda10,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,20,2.3073140473830147,0.004382015083123697
+AEM_T350K_lambda10,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,20,0.1510606182138075,0.0014784182697678862
+AEM_T350K_lambda10,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",20,1.5010286181176373,0.004827890684460836
+AEM_T350K_lambda10,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",20,-0.5666311900783836,0.0028583014486722315
+AEM_T350K_lambda10,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,20,-7.474152470599554,0.03031151295944713
+AEM_T350K_lambda10,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,20,-1.882043320554904,0.011560851576851477
+AEM_T350K_lambda10,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,20,-12.317658171334472,0.030584916201234776
+AEM_T350K_lambda10,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,20,-5.562152430456382,0.0354460154986154
+AEM_T350K_lambda10,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,20,0.9257409299413354,0.030083959530687494
+AEM_T350K_lambda10,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,20,0.27439393443406507,0.008609401947819235
+AEM_T350K_lambda5,D_str_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.04837659018534458,0.001986610145302573
+AEM_T350K_lambda5,D_total_A2_ps,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.030329969812887422,0.0019296754635510927
+AEM_T350K_lambda5,raw_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,4.47170201374555,0.05782673524798453
+AEM_T350K_lambda5,pair_rate,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.49682009511388237,0.012511135940884608
+AEM_T350K_lambda5,f_matched,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.010665237524957323,0.00039273145413898066
+AEM_T350K_lambda5,f_eff_exposure,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.010657279288588492,0.0003895989518810856
+AEM_T350K_lambda5,reference_selection_ratio,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.9993886514871235,0.0030964731745590293
+AEM_T350K_lambda5,fintra_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.2437931129185846,0.004053808801561156
+AEM_T350K_lambda5,f_inter_boundary,complete-block 10–100 ps fits,Block mean; membrane windows require persistent aqueous activity,22,0.04377611826790424,0.0015135059716568798
+AEM_T350K_lambda5,G0,complete same-block pair residences,Entry excluded; terminal exit included,22,13.355032830443571,0.05961726250795514
+AEM_T350K_lambda5,G_internal2,complete same-block pair residences,Entry excluded; terminal exit included,22,4.915314465902535,0.02494929123741991
+AEM_T350K_lambda5,G_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,22,6.048373906424957,0.002410445561740502
+AEM_T350K_lambda5,G_internal_terminal2,complete same-block pair residences,Entry excluded; terminal exit included,22,2.391344458116079,0.04418116476585196
+AEM_T350K_lambda5,residence_ps,complete same-block pair residences,Entry excluded; terminal exit included,22,2.017493442053048,0.04356027007934107
+AEM_T350K_lambda5,equilibrium_mean_accepted_water_HB,equilibrium,Accepted hydrogen bonds from neutral aqueous water only,22,3.419033919375968,0.011318218436291884
+AEM_T350K_lambda5,equilibrium_four_accepted,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.41009692533431713,0.00647350761260958
+AEM_T350K_lambda5,equilibrium_three_accepted_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.06425168361513657,0.0031801671311710708
+AEM_T350K_lambda5,equilibrium_three_accepted_no_water_donation,equilibrium,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.45724832698823126,0.007048716342067844
+AEM_T350K_lambda5,pretransfer_mean_accepted_water_HB,pretransfer,Accepted hydrogen bonds from neutral aqueous water only,22,2.882267821504606,0.015356437336015228
+AEM_T350K_lambda5,pretransfer_four_accepted,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.09655989596218743,0.004186048224417115
+AEM_T350K_lambda5,pretransfer_three_accepted_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.16246666940745857,0.00793454968019705
+AEM_T350K_lambda5,pretransfer_three_accepted_no_water_donation,pretransfer,Water-specific count; no-water-donation does not establish a truly dangling OH,22,0.5258188686562563,0.007159184475116201
+AEM_T350K_lambda5,entry_fraction_no_alternative_A,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,22,0.1239490794066531,0.00892522616735222
+AEM_T350K_lambda5,no_alternative_A_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.6458189045783234,0.015772564787215188
+AEM_T350K_lambda5,no_alternative_A_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.3171181676677372,0.013984629940287978
+AEM_T350K_lambda5,no_alternative_A_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,1.345304831112414,0.04575035354533871
+AEM_T350K_lambda5,entry_fraction_previous_X_eligible,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,22,0.9565388882317751,0.0011544128091579022
+AEM_T350K_lambda5,previous_X_eligible_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.5792799004053389,0.005714849341495387
+AEM_T350K_lambda5,previous_X_eligible_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.21458404384071705,0.003709692211610159
+AEM_T350K_lambda5,previous_X_eligible_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,1.9814094174981527,0.04352091887483542
+AEM_T350K_lambda5,entry_fraction_B_three_water_accept_and_donate,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,22,0.21938213122109698,0.007662290938951346
+AEM_T350K_lambda5,B_three_water_accept_and_donate_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.5385622659039244,0.0055877850976000214
+AEM_T350K_lambda5,B_three_water_accept_and_donate_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.24828912464606082,0.006421628897287588
+AEM_T350K_lambda5,B_three_water_accept_and_donate_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,1.8151511488620355,0.04265222187015448
+AEM_T350K_lambda5,entry_fraction_no_forward_relay,post-entry pair geometry,Denominator includes all valid complete pair residences; absent state rows count as zero,22,0.5382950986493422,0.005627099240380332
+AEM_T350K_lambda5,no_forward_relay_P_exact,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.5610938565615434,0.0045057535605633635
+AEM_T350K_lambda5,no_forward_relay_P_onward,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,0.20937849127175578,0.003523218076224773
+AEM_T350K_lambda5,no_forward_relay_mean_residence_ps,post-entry pair geometry,State-conditioned block means; accepted/donated bonds refer to water,22,1.919980020933572,0.04096929388874103
+AEM_T350K_lambda5,P_A_side,all classified exits,Uniform donor selection retains observed exit side,22,0.7801369194128834,0.0037874041147758918
+AEM_T350K_lambda5,P_exact_matched,covered observed exits,Uniform donor selection retains observed exit side,22,0.5608677971667712,0.005593949662699184
+AEM_T350K_lambda5,P_exact_null,covered observed exits,Uniform donor selection retains observed exit side,22,0.385882226203624,0.005331222767512582
+AEM_T350K_lambda5,P_exact_given_A_obs,covered observed exits,Uniform donor selection retains observed exit side,22,0.7178417330173777,0.0049389028590463135
+AEM_T350K_lambda5,P_exact_given_A_null,covered observed exits,Uniform donor selection retains observed exit side,22,0.4937917414151714,0.00546208911300099
+AEM_T350K_lambda5,coverage,all classified exits,Uniform donor selection retains observed exit side,22,0.9971113897778107,0.0002486446059800395
+AEM_T350K_lambda5,A_candidate_count,covered observed exits,Uniform donor selection retains observed exit side,22,2.068325908693109,0.013175012901841981
+AEM_T350K_lambda5,observed_minus_reference,covered observed exits,Paired observed-minus-reference difference within each block,22,0.17498557096314712,0.002944022242581583
+AEM_T350K_lambda5,observed_over_reference,covered observed exits,"Mean of block ratios, not ratio of condition means",22,1.4556844929989128,0.010663922428988618
+AEM_T350K_lambda5,B_three_water_accept_and_donate_adjacent_ratio,post-entry three accepted water HBs and water donation,"Sum valid adjacent dot products / sum all class-origin squared pair displacements; finite support, not a cosine or long-time correlation factor",22,-0.6801973940876541,0.006164049776744158
+AEM_T350K_lambda5,adjacent_branch_back_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,22,-7.506712289154293,0.05055003887380087
+AEM_T350K_lambda5,adjacent_branch_back_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,22,-1.6551583054816417,0.027227234186984882
+AEM_T350K_lambda5,adjacent_exact_return_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,22,-13.126299507706541,0.08191526787618622
+AEM_T350K_lambda5,adjacent_exact_return_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,22,-7.3513873360884725,0.1104942101835658
+AEM_T350K_lambda5,adjacent_onward_mean_dot_A2,adjacent pair products,Pathway label belongs to the right residence; conditional dot product,22,0.4432750733558804,0.07720341502111329
+AEM_T350K_lambda5,adjacent_onward_weighted_dot_A2,adjacent pair products,Weighted dot product; pathway contributions sum to the adjacent average,22,0.09793756869559318,0.01682355035332877

@@ -1,0 +1,12 @@
+figures/output/
+__pycache__/
+*.pyc
+.DS_Store
+# trajectories and large binaries are not stored here
+*.xyz
+*.extxyz
+*.h5
+*.hdf5
+*.model
+# event records from Zenodo (unpacked into reproduce/records/)
+reproduce/records/
